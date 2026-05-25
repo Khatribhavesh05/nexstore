@@ -24,7 +24,7 @@
 
 <br />
 
-![NexStore Preview](https://images.unsplash.com/photo-1518770660439-4636190af475?w=900&q=80)
+
 
 </div>
 
